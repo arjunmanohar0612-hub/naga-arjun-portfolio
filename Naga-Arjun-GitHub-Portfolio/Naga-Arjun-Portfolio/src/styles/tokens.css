@@ -1,0 +1,55 @@
+:root {
+  color-scheme: dark;
+
+  /* Core Palette */
+  --bg-primary: #080a09;
+  --bg-surface: #0d110f;
+  --bg-surface-elevated: #121714;
+  --bg-glass: rgba(8, 10, 9, 0.78);
+
+  --accent-neon: #b6ff4a;
+  --accent-neon-soft: rgba(182, 255, 74, 0.12);
+  --accent-neon-glow: rgba(182, 255, 74, 0.35);
+  --accent-cyan: #2cf6d6;
+  --accent-crimson: #ff3e6c;
+
+  --text-primary: #f2f6f3;
+  --text-secondary: #a2aea6;
+  --text-muted: #6c7770;
+  --text-on-accent: #080a09;
+
+  --border-subtle: rgba(242, 246, 243, 0.08);
+  --border-accent: rgba(182, 255, 74, 0.28);
+  --border-accent-strong: rgba(182, 255, 74, 0.6);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.75rem, 3vw, 2.5rem);
+  --text-3xl: clamp(2.15rem, 4.2vw, 3.35rem);
+  --text-hero: clamp(3rem, 9.2vw, 7.25rem);
+
+  /* Layout & Spacing */
+  --container-max: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-py: clamp(4.5rem, 9vw, 8.5rem);
+  --nav-height: 76px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  /* Transitions */
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 640ms;
+}
